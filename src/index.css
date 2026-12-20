@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #f8f9fc;
+  color: #202334;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ChatFlow AI main theme */
+.app-shell {
+  background: #f8f9fc;
+  color: #202334;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+/* Dark mode */
+.app-shell.dark-mode {
+  background: #111827;
+  color: #f3f4f6;
+}
+
+/* Sidebar, header and cards */
+.dark-mode aside,
+.dark-mode header,
+.dark-mode .bg-white {
+  background-color: #1f2937 !important;
+  color: #f3f4f6 !important;
+}
+
+/* Backgrounds */
+.dark-mode .bg-gray-50 {
+  background-color: #111827 !important;
+}
+
+/* Borders */
+.dark-mode .border-gray-100,
+.dark-mode .border-gray-200,
+.dark-mode .border-gray-300 {
+  border-color: #374151 !important;
+}
+
+/* Text colours */
+.dark-mode .text-gray-900,
+.dark-mode .text-gray-800,
+.dark-mode .text-gray-700,
+.dark-mode .text-gray-600 {
+  color: #e5e7eb !important;
+}
+
+.dark-mode .text-gray-500,
+.dark-mode .text-gray-400 {
+  color: #9ca3af !important;
+}
+
+/* Hover effects */
+.dark-mode .hover\:bg-gray-50:hover,
+.dark-mode .hover\:bg-gray-100:hover {
+  background-color: #374151 !important;
+}
+
+/* Input area */
+.dark-mode textarea,
+.dark-mode input {
+  color: #f3f4f6;
+}
+
+.dark-mode textarea::placeholder,
+.dark-mode input::placeholder {
+  color: #9ca3af;
+}
+
+/* Markdown formatting */
+.dark-mode .markdown-content h1,
+.dark-mode .markdown-content h2,
+.dark-mode .markdown-content h3 {
+  color: #f9fafb !important;
+}
+
+.dark-mode .markdown-content blockquote {
+  background-color: #312e46 !important;
+  color: #d1d5db !important;
+}
+
+.dark-mode .markdown-content th {
+  background-color: #374151 !important;
+  color: #f9fafb !important;
+}
+
+.dark-mode .markdown-content td {
+  border-color: #374151 !important;
+}
+
+.dark-mode .markdown-content table,
+.dark-mode .markdown-content hr {
+  border-color: #374151 !important;
+}
+
+/* Theme toggle */
+.dark-mode button[aria-label="Switch to light mode"] {
+  background-color: #374151 !important;
+  border-color: #4b5563 !important;
+  color: #fbbf24 !important;
+}
